@@ -37,7 +37,7 @@ export const programs: Program[] = [
     location: "Arusha",
     price: "$300 / week",
     priceNote: PRICE_NOTE,
-    image: "/images/legal-group.jpeg",
+    image: "/images/legal-team.jpeg",
     partner: "Mlacha & Associates Advocates",
     description: "Work alongside specialized NGOs and law firms focusing on women's rights, land disputes, and family law.",
     highlights: ["Legal Research and Writing", "Court Observations", "Legal Aid Outreach", "Human Rights Advocacy"],
