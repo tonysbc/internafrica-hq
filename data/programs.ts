@@ -12,6 +12,8 @@ export interface Program {
   inclusions: string[];
   itinerary: { title: string; desc: string }[];
   image: string;
+  /** CSS object-position for card crops, e.g. "center 10%". Defaults to center. */
+  imagePosition?: string;
   instagramUrl?: string;
 }
 
@@ -38,6 +40,7 @@ export const programs: Program[] = [
     price: "$300 / week",
     priceNote: PRICE_NOTE,
     image: "/images/legal-team.jpeg",
+    imagePosition: "center 10%",
     partner: "Mlacha & Associates Advocates",
     description: "Work alongside specialized NGOs and law firms focusing on women's rights, land disputes, and family law.",
     highlights: ["Legal Research and Writing", "Court Observations", "Legal Aid Outreach", "Human Rights Advocacy"],
